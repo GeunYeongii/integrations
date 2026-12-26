@@ -1742,6 +1742,10 @@
           type: integer
           description: |
             Connection for the type
+        - name: user
+          type: keyword
+          description: |
+            Authenticated user
         - name: utmaction
           type: keyword
           description: |

@@ -728,6 +728,7 @@ The `log` data stream collects all log types from the FortiGate firewall, includ
 | fortinet.firewall.urltype | URL filter type | keyword |
 | fortinet.firewall.used | Number of Used IPs | integer |
 | fortinet.firewall.used_for_type | Connection for the type | integer |
+| fortinet.firewall.user | Authenticated user | keyword |
 | fortinet.firewall.utmaction | Security action performed by UTM | keyword |
 | fortinet.firewall.utmref | UTM reference | keyword |
 | fortinet.firewall.valid |  | integer |

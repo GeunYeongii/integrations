@@ -799,6 +799,12 @@ processors:
       if: ctx.source?.user?.name != null
       allow_duplicates: false
   - append:
+      tag: append_related_user_from_fortinet_firewall_user_2b7e4f90
+      field: related.user
+      value: "{{{fortinet.firewall.user}}}"
+      if: ctx.fortinet?.firewall?.user != null
+      allow_duplicates: false
+  - append:
       tag: append_related_user_8f37bc82
       field: related.user
       value: "{{{destination.user.name}}}"

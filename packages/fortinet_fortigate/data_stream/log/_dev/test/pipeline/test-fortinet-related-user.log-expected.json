@@ -1,0 +1,627 @@
+{
+    "expected": [
+        {
+            "@timestamp": "2026-07-29T16:01:52.000+02:00",
+            "destination": {
+                "bytes": 219,
+                "ip": "10.10.10.10",
+                "mac": "00-00-5E-00-53-02",
+                "packets": 1,
+                "port": 53
+            },
+            "ecs": {
+                "version": "8.17.0"
+            },
+            "event": {
+                "action": "accept",
+                "category": [
+                    "network"
+                ],
+                "code": "0000000013",
+                "duration": 180000000000,
+                "kind": "event",
+                "original": "<189>date=2026-07-29 time=16:01:52 devname=\"FGT-01\" devid=\"FG100FTK00000001\" eventtime=1785333711391645902 tz=\"+0200\" logid=\"0000000013\" type=\"traffic\" subtype=\"forward\" level=\"notice\" vd=\"root\" srcip=192.168.1.10 srcname=\"MyPC       \" srcport=59144 srcintf=\"LAN\" srcintfrole=\"lan\" dstip=10.10.10.10 dstport=53 dstintf=\"DST_INF\" dstintfrole=\"lan\" srccountry=\"Reserved\" dstcountry=\"Reserved\" sessionid=998282275 proto=17 action=\"accept\" policyid=743 policytype=\"policy\" poluuid=\"903e1662-6407-51f1-c637-951e1f47ff7c\" policyname=\"POLICYNAME\" user=\"User_A\" authserver=\"FSSO_DC\" service=\"DNS\" trandisp=\"noop\" appcat=\"unscanned\" duration=180 sentbyte=102 rcvdbyte=219 sentpkt=1 rcvdpkt=1 osname=\"Windows\" srcswversion=\"10/11\" unauthuser=\"User_B\" unauthusersource=\"kerberos\" mastersrcmac=\"00:00:5e:00:53:01\" srcmac=\"00:00:5e:00:53:01\" srcserver=0 dsthwvendor=\"Cisco\" masterdstmac=\"00:00:5e:00:53:02\" dstmac=\"00:00:5e:00:53:02\" dstserver=0",
+                "outcome": "success",
+                "start": "2026-07-29T16:01:51.391+02:00",
+                "timezone": "+0200",
+                "type": [
+                    "connection",
+                    "end",
+                    "allowed"
+                ]
+            },
+            "fortinet": {
+                "firewall": {
+                    "action": "accept",
+                    "authserver": "FSSO_DC",
+                    "dstcountry": "Reserved",
+                    "dsthwvendor": "Cisco",
+                    "dstintfrole": "lan",
+                    "dstserver": "0",
+                    "masterdstmac": "00:00:5e:00:53:02",
+                    "mastersrcmac": "00:00:5e:00:53:01",
+                    "osname": "Windows",
+                    "sessionid": "998282275",
+                    "srccountry": "Reserved",
+                    "srcintfrole": "lan",
+                    "srcname": "MyPC       ",
+                    "srcserver": "0",
+                    "srcswversion": "10/11",
+                    "subtype": "forward",
+                    "trandisp": "noop",
+                    "type": "traffic",
+                    "unauthusersource": "kerberos",
+                    "user": "User_A",
+                    "vd": "root"
+                }
+            },
+            "host": {
+                "name": "mypc       "
+            },
+            "log": {
+                "level": "notice",
+                "syslog": {
+                    "facility": {
+                        "code": 23
+                    },
+                    "priority": 189,
+                    "severity": {
+                        "code": 5
+                    }
+                }
+            },
+            "network": {
+                "bytes": 321,
+                "direction": "internal",
+                "iana_number": "17",
+                "packets": 2,
+                "protocol": "dns",
+                "transport": "udp"
+            },
+            "observer": {
+                "egress": {
+                    "interface": {
+                        "name": "DST_INF"
+                    }
+                },
+                "ingress": {
+                    "interface": {
+                        "name": "LAN"
+                    }
+                },
+                "name": "FGT-01",
+                "product": "Fortigate",
+                "serial_number": "FG100FTK00000001",
+                "type": "firewall",
+                "vendor": "Fortinet"
+            },
+            "related": {
+                "hosts": [
+                    "mypc       "
+                ],
+                "ip": [
+                    "192.168.1.10",
+                    "10.10.10.10"
+                ],
+                "user": [
+                    "User_B",
+                    "User_A"
+                ]
+            },
+            "rule": {
+                "category": "unscanned",
+                "id": "743",
+                "name": "POLICYNAME",
+                "ruleset": "policy",
+                "uuid": "903e1662-6407-51f1-c637-951e1f47ff7c"
+            },
+            "source": {
+                "bytes": 102,
+                "ip": "192.168.1.10",
+                "mac": "00-00-5E-00-53-01",
+                "packets": 1,
+                "port": 59144,
+                "user": {
+                    "name": "User_B"
+                }
+            },
+            "tags": [
+                "preserve_original_event"
+            ]
+        },
+        {
+            "@timestamp": "2026-07-29T16:01:52.000+02:00",
+            "destination": {
+                "bytes": 219,
+                "ip": "10.10.10.10",
+                "mac": "00-00-5E-00-53-02",
+                "packets": 1,
+                "port": 53
+            },
+            "ecs": {
+                "version": "8.17.0"
+            },
+            "event": {
+                "action": "accept",
+                "category": [
+                    "network"
+                ],
+                "code": "0000000013",
+                "duration": 180000000000,
+                "kind": "event",
+                "original": "<189>date=2026-07-29 time=16:01:52 devname=\"FGT-01\" devid=\"FG100FTK00000001\" eventtime=1785333711391645902 tz=\"+0200\" logid=\"0000000013\" type=\"traffic\" subtype=\"forward\" level=\"notice\" vd=\"root\" srcip=192.168.1.10 srcname=\"MyPC       \" srcport=59144 srcintf=\"LAN\" srcintfrole=\"lan\" dstip=10.10.10.10 dstport=53 dstintf=\"DST_INF\" dstintfrole=\"lan\" srccountry=\"Reserved\" dstcountry=\"Reserved\" sessionid=998282276 proto=17 action=\"accept\" policyid=743 policytype=\"policy\" poluuid=\"903e1662-6407-51f1-c637-951e1f47ff7c\" policyname=\"POLICYNAME\" user=\"USER_A\" authserver=\"FSSO_DC\" service=\"DNS\" trandisp=\"noop\" appcat=\"unscanned\" duration=180 sentbyte=102 rcvdbyte=219 sentpkt=1 rcvdpkt=1 osname=\"Windows\" srcswversion=\"10/11\" unauthuser=\"user_a\" unauthusersource=\"kerberos\" mastersrcmac=\"00:00:5e:00:53:01\" srcmac=\"00:00:5e:00:53:01\" srcserver=0 dsthwvendor=\"Cisco\" masterdstmac=\"00:00:5e:00:53:02\" dstmac=\"00:00:5e:00:53:02\" dstserver=0",
+                "outcome": "success",
+                "start": "2026-07-29T16:01:51.391+02:00",
+                "timezone": "+0200",
+                "type": [
+                    "connection",
+                    "end",
+                    "allowed"
+                ]
+            },
+            "fortinet": {
+                "firewall": {
+                    "action": "accept",
+                    "authserver": "FSSO_DC",
+                    "dstcountry": "Reserved",
+                    "dsthwvendor": "Cisco",
+                    "dstintfrole": "lan",
+                    "dstserver": "0",
+                    "masterdstmac": "00:00:5e:00:53:02",
+                    "mastersrcmac": "00:00:5e:00:53:01",
+                    "osname": "Windows",
+                    "sessionid": "998282276",
+                    "srccountry": "Reserved",
+                    "srcintfrole": "lan",
+                    "srcname": "MyPC       ",
+                    "srcserver": "0",
+                    "srcswversion": "10/11",
+                    "subtype": "forward",
+                    "trandisp": "noop",
+                    "type": "traffic",
+                    "unauthusersource": "kerberos",
+                    "user": "USER_A",
+                    "vd": "root"
+                }
+            },
+            "host": {
+                "name": "mypc       "
+            },
+            "log": {
+                "level": "notice",
+                "syslog": {
+                    "facility": {
+                        "code": 23
+                    },
+                    "priority": 189,
+                    "severity": {
+                        "code": 5
+                    }
+                }
+            },
+            "network": {
+                "bytes": 321,
+                "direction": "internal",
+                "iana_number": "17",
+                "packets": 2,
+                "protocol": "dns",
+                "transport": "udp"
+            },
+            "observer": {
+                "egress": {
+                    "interface": {
+                        "name": "DST_INF"
+                    }
+                },
+                "ingress": {
+                    "interface": {
+                        "name": "LAN"
+                    }
+                },
+                "name": "FGT-01",
+                "product": "Fortigate",
+                "serial_number": "FG100FTK00000001",
+                "type": "firewall",
+                "vendor": "Fortinet"
+            },
+            "related": {
+                "hosts": [
+                    "mypc       "
+                ],
+                "ip": [
+                    "192.168.1.10",
+                    "10.10.10.10"
+                ],
+                "user": [
+                    "user_a",
+                    "USER_A"
+                ]
+            },
+            "rule": {
+                "category": "unscanned",
+                "id": "743",
+                "name": "POLICYNAME",
+                "ruleset": "policy",
+                "uuid": "903e1662-6407-51f1-c637-951e1f47ff7c"
+            },
+            "source": {
+                "bytes": 102,
+                "ip": "192.168.1.10",
+                "mac": "00-00-5E-00-53-01",
+                "packets": 1,
+                "port": 59144,
+                "user": {
+                    "name": "user_a"
+                }
+            },
+            "tags": [
+                "preserve_original_event"
+            ]
+        },
+        {
+            "@timestamp": "2026-07-29T16:01:52.000+02:00",
+            "destination": {
+                "bytes": 219,
+                "ip": "10.10.10.10",
+                "mac": "00-00-5E-00-53-02",
+                "packets": 1,
+                "port": 53
+            },
+            "ecs": {
+                "version": "8.17.0"
+            },
+            "event": {
+                "action": "accept",
+                "category": [
+                    "network"
+                ],
+                "code": "0000000013",
+                "duration": 180000000000,
+                "kind": "event",
+                "original": "<189>date=2026-07-29 time=16:01:52 devname=\"FGT-01\" devid=\"FG100FTK00000001\" eventtime=1785333711391645902 tz=\"+0200\" logid=\"0000000013\" type=\"traffic\" subtype=\"forward\" level=\"notice\" vd=\"root\" srcip=192.168.1.10 srcname=\"MyPC       \" srcport=59144 srcintf=\"LAN\" srcintfrole=\"lan\" dstip=10.10.10.10 dstport=53 dstintf=\"DST_INF\" dstintfrole=\"lan\" srccountry=\"Reserved\" dstcountry=\"Reserved\" sessionid=998282277 proto=17 action=\"accept\" policyid=743 policytype=\"policy\" poluuid=\"903e1662-6407-51f1-c637-951e1f47ff7c\" policyname=\"POLICYNAME\" user=\"User_A\" authserver=\"FSSO_DC\" service=\"DNS\" trandisp=\"noop\" appcat=\"unscanned\" duration=180 sentbyte=102 rcvdbyte=219 sentpkt=1 rcvdpkt=1 osname=\"Windows\" srcswversion=\"10/11\" unauthuser=\"User_A\" unauthusersource=\"kerberos\" mastersrcmac=\"00:00:5e:00:53:01\" srcmac=\"00:00:5e:00:53:01\" srcserver=0 dsthwvendor=\"Cisco\" masterdstmac=\"00:00:5e:00:53:02\" dstmac=\"00:00:5e:00:53:02\" dstserver=0",
+                "outcome": "success",
+                "start": "2026-07-29T16:01:51.391+02:00",
+                "timezone": "+0200",
+                "type": [
+                    "connection",
+                    "end",
+                    "allowed"
+                ]
+            },
+            "fortinet": {
+                "firewall": {
+                    "action": "accept",
+                    "authserver": "FSSO_DC",
+                    "dstcountry": "Reserved",
+                    "dsthwvendor": "Cisco",
+                    "dstintfrole": "lan",
+                    "dstserver": "0",
+                    "masterdstmac": "00:00:5e:00:53:02",
+                    "mastersrcmac": "00:00:5e:00:53:01",
+                    "osname": "Windows",
+                    "sessionid": "998282277",
+                    "srccountry": "Reserved",
+                    "srcintfrole": "lan",
+                    "srcname": "MyPC       ",
+                    "srcserver": "0",
+                    "srcswversion": "10/11",
+                    "subtype": "forward",
+                    "trandisp": "noop",
+                    "type": "traffic",
+                    "unauthusersource": "kerberos",
+                    "user": "User_A",
+                    "vd": "root"
+                }
+            },
+            "host": {
+                "name": "mypc       "
+            },
+            "log": {
+                "level": "notice",
+                "syslog": {
+                    "facility": {
+                        "code": 23
+                    },
+                    "priority": 189,
+                    "severity": {
+                        "code": 5
+                    }
+                }
+            },
+            "network": {
+                "bytes": 321,
+                "direction": "internal",
+                "iana_number": "17",
+                "packets": 2,
+                "protocol": "dns",
+                "transport": "udp"
+            },
+            "observer": {
+                "egress": {
+                    "interface": {
+                        "name": "DST_INF"
+                    }
+                },
+                "ingress": {
+                    "interface": {
+                        "name": "LAN"
+                    }
+                },
+                "name": "FGT-01",
+                "product": "Fortigate",
+                "serial_number": "FG100FTK00000001",
+                "type": "firewall",
+                "vendor": "Fortinet"
+            },
+            "related": {
+                "hosts": [
+                    "mypc       "
+                ],
+                "ip": [
+                    "192.168.1.10",
+                    "10.10.10.10"
+                ],
+                "user": [
+                    "User_A"
+                ]
+            },
+            "rule": {
+                "category": "unscanned",
+                "id": "743",
+                "name": "POLICYNAME",
+                "ruleset": "policy",
+                "uuid": "903e1662-6407-51f1-c637-951e1f47ff7c"
+            },
+            "source": {
+                "bytes": 102,
+                "ip": "192.168.1.10",
+                "mac": "00-00-5E-00-53-01",
+                "packets": 1,
+                "port": 59144,
+                "user": {
+                    "name": "User_A"
+                }
+            },
+            "tags": [
+                "preserve_original_event"
+            ]
+        },
+        {
+            "@timestamp": "2026-07-29T16:01:52.000+02:00",
+            "destination": {
+                "bytes": 219,
+                "ip": "10.10.10.10",
+                "mac": "00-00-5E-00-53-02",
+                "packets": 1,
+                "port": 53
+            },
+            "ecs": {
+                "version": "8.17.0"
+            },
+            "event": {
+                "action": "accept",
+                "category": [
+                    "network"
+                ],
+                "code": "0000000013",
+                "duration": 180000000000,
+                "kind": "event",
+                "original": "<189>date=2026-07-29 time=16:01:52 devname=\"FGT-01\" devid=\"FG100FTK00000001\" eventtime=1785333711391645902 tz=\"+0200\" logid=\"0000000013\" type=\"traffic\" subtype=\"forward\" level=\"notice\" vd=\"root\" srcip=192.168.1.10 srcname=\"MyPC       \" srcport=59144 srcintf=\"LAN\" srcintfrole=\"lan\" dstip=10.10.10.10 dstport=53 dstintf=\"DST_INF\" dstintfrole=\"lan\" srccountry=\"Reserved\" dstcountry=\"Reserved\" sessionid=998282278 proto=17 action=\"accept\" policyid=743 policytype=\"policy\" poluuid=\"903e1662-6407-51f1-c637-951e1f47ff7c\" policyname=\"POLICYNAME\" user=\"User_A\" authserver=\"FSSO_DC\" service=\"DNS\" trandisp=\"noop\" appcat=\"unscanned\" duration=180 sentbyte=102 rcvdbyte=219 sentpkt=1 rcvdpkt=1 osname=\"Windows\" srcswversion=\"10/11\" mastersrcmac=\"00:00:5e:00:53:01\" srcmac=\"00:00:5e:00:53:01\" srcserver=0 dsthwvendor=\"Cisco\" masterdstmac=\"00:00:5e:00:53:02\" dstmac=\"00:00:5e:00:53:02\" dstserver=0",
+                "outcome": "success",
+                "start": "2026-07-29T16:01:51.391+02:00",
+                "timezone": "+0200",
+                "type": [
+                    "connection",
+                    "end",
+                    "allowed"
+                ]
+            },
+            "fortinet": {
+                "firewall": {
+                    "action": "accept",
+                    "authserver": "FSSO_DC",
+                    "dstcountry": "Reserved",
+                    "dsthwvendor": "Cisco",
+                    "dstintfrole": "lan",
+                    "dstserver": "0",
+                    "masterdstmac": "00:00:5e:00:53:02",
+                    "mastersrcmac": "00:00:5e:00:53:01",
+                    "osname": "Windows",
+                    "sessionid": "998282278",
+                    "srccountry": "Reserved",
+                    "srcintfrole": "lan",
+                    "srcname": "MyPC       ",
+                    "srcserver": "0",
+                    "srcswversion": "10/11",
+                    "subtype": "forward",
+                    "trandisp": "noop",
+                    "type": "traffic",
+                    "vd": "root"
+                }
+            },
+            "host": {
+                "name": "mypc       "
+            },
+            "log": {
+                "level": "notice",
+                "syslog": {
+                    "facility": {
+                        "code": 23
+                    },
+                    "priority": 189,
+                    "severity": {
+                        "code": 5
+                    }
+                }
+            },
+            "network": {
+                "bytes": 321,
+                "direction": "internal",
+                "iana_number": "17",
+                "packets": 2,
+                "protocol": "dns",
+                "transport": "udp"
+            },
+            "observer": {
+                "egress": {
+                    "interface": {
+                        "name": "DST_INF"
+                    }
+                },
+                "ingress": {
+                    "interface": {
+                        "name": "LAN"
+                    }
+                },
+                "name": "FGT-01",
+                "product": "Fortigate",
+                "serial_number": "FG100FTK00000001",
+                "type": "firewall",
+                "vendor": "Fortinet"
+            },
+            "related": {
+                "hosts": [
+                    "mypc       "
+                ],
+                "ip": [
+                    "192.168.1.10",
+                    "10.10.10.10"
+                ],
+                "user": [
+                    "User_A"
+                ]
+            },
+            "rule": {
+                "category": "unscanned",
+                "id": "743",
+                "name": "POLICYNAME",
+                "ruleset": "policy",
+                "uuid": "903e1662-6407-51f1-c637-951e1f47ff7c"
+            },
+            "source": {
+                "bytes": 102,
+                "ip": "192.168.1.10",
+                "mac": "00-00-5E-00-53-01",
+                "packets": 1,
+                "port": 59144,
+                "user": {
+                    "name": "User_A"
+                }
+            },
+            "tags": [
+                "preserve_original_event"
+            ]
+        },
+        {
+            "@timestamp": "2026-07-29T16:02:10.000+02:00",
+            "destination": {
+                "bytes": 0,
+                "ip": "10.10.10.11",
+                "port": 443
+            },
+            "ecs": {
+                "version": "8.17.0"
+            },
+            "event": {
+                "action": "ftgd_blk",
+                "category": [
+                    "network"
+                ],
+                "code": "0316013056",
+                "kind": "event",
+                "original": "<189>date=2026-07-29 time=16:02:10 devname=\"FGT-01\" devid=\"FG100FTK00000001\" eventtime=1785333730391645902 tz=\"+0200\" logid=\"0316013056\" type=\"utm\" subtype=\"webfilter\" eventtype=\"ftgd_blk\" level=\"warning\" vd=\"root\" policyid=743 sessionid=998282279 user=\"User_A\" authserver=\"FSSO_DC\" srcip=192.168.1.10 srcport=59145 srcintf=\"LAN\" srcintfrole=\"lan\" dstip=10.10.10.11 dstport=443 dstintf=\"DST_INF\" dstintfrole=\"lan\" proto=6 service=\"HTTPS\" hostname=\"www.example.com\" profile=\"default\" action=\"blocked\" reqtype=\"direct\" url=\"https://www.example.com/\" sentbyte=100 rcvdbyte=0 direction=\"outgoing\" msg=\"URL belongs to a denied category in policy\" cat=26 catdesc=\"Malicious Websites\" unauthuser=\"User_B\" unauthusersource=\"kerberos\"",
+                "outcome": "success",
+                "start": "2026-07-29T16:02:10.391+02:00",
+                "timezone": "+0200",
+                "type": [
+                    "denied"
+                ]
+            },
+            "fortinet": {
+                "firewall": {
+                    "action": "blocked",
+                    "authserver": "FSSO_DC",
+                    "cat": "26",
+                    "dstintfrole": "lan",
+                    "reqtype": "direct",
+                    "sessionid": "998282279",
+                    "srcintfrole": "lan",
+                    "subtype": "webfilter",
+                    "type": "utm",
+                    "unauthusersource": "kerberos",
+                    "user": "User_A",
+                    "vd": "root"
+                }
+            },
+            "log": {
+                "level": "warning",
+                "syslog": {
+                    "facility": {
+                        "code": 23
+                    },
+                    "priority": 189,
+                    "severity": {
+                        "code": 5
+                    }
+                }
+            },
+            "message": "URL belongs to a denied category in policy",
+            "network": {
+                "bytes": 100,
+                "direction": "outbound",
+                "iana_number": "6",
+                "protocol": "https",
+                "transport": "tcp"
+            },
+            "observer": {
+                "egress": {
+                    "interface": {
+                        "name": "DST_INF"
+                    }
+                },
+                "ingress": {
+                    "interface": {
+                        "name": "LAN"
+                    }
+                },
+                "name": "FGT-01",
+                "product": "Fortigate",
+                "serial_number": "FG100FTK00000001",
+                "type": "firewall",
+                "vendor": "Fortinet"
+            },
+            "related": {
+                "ip": [
+                    "192.168.1.10",
+                    "10.10.10.11"
+                ],
+                "user": [
+                    "User_B",
+                    "User_A"
+                ]
+            },
+            "rule": {
+                "category": "Malicious Websites",
+                "id": "743",
+                "ruleset": "default"
+            },
+            "source": {
+                "bytes": 100,
+                "ip": "192.168.1.10",
+                "port": 59145,
+                "user": {
+                    "name": "User_B"
+                }
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "url": {
+                "domain": "www.example.com",
+                "full": "https://www.example.com/",
+                "path": "/",
+                "scheme": "https"
+            }
+        }
+    ]
+}
