@@ -81,7 +81,7 @@ processors:
     - set:
           field: event.kind
           value: alert
-          if: ctx.barracuda.waf?.severitylevel != null && ["ALER", "EMER", "CRIT", "ALERT", "CRITICAL","EMERGENCY"].contains(ctx.barracuda.waf.severity_level)
+          if: ctx.barracuda.waf?.severity_level != null && ["ALER", "EMER", "CRIT", "ALERT", "CRITICAL","EMERGENCY"].contains(ctx.barracuda.waf.severity_level)
     - set:
           field: event.kind
           value: event

@@ -1,4 +1,9 @@
 # newer versions go on top
+- version: "1.19.1"
+  changes:
+    - description: Set `event.kind` to `alert` for web firewall logs with an alert, critical or emergency severity.
+      type: bugfix
+      link: https://github.com/elastic/integrations/pull/1
 - version: "1.19.0"
   changes:
     - description: Changed owners.
