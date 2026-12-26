@@ -718,8 +718,8 @@ processors:
             field: error.message
             value: 'Processor {{{_ingest.on_failure_processor_type}}} with tag {{{_ingest.on_failure_processor_tag}}} in pipeline {{{_ingest.on_failure_pipeline}}} failed with message: {{{_ingest.on_failure_message}}}'
   - set:
-      field: source.port
-      tag: set_source_port_from_dns_server_port_5bf43eb9
+      field: destination.port
+      tag: set_destination_port_from_dns_server_port_5bf43eb9
       copy_from: zscaler_zia.dns.server.port
       ignore_empty_value: true
   - rename:

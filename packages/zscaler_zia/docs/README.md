@@ -631,7 +631,8 @@ An example event for `dns` looks as following:
             "region_iso_code": "CN-22",
             "region_name": "Jilin Sheng"
         },
-        "ip": "175.16.199.0"
+        "ip": "175.16.199.0",
+        "port": 1025
     },
     "device": {
         "model": {
@@ -734,8 +735,7 @@ An example event for `dns` looks as following:
             "region_iso_code": "GB-ENG",
             "region_name": "England"
         },
-        "ip": "81.2.69.192",
-        "port": 1025
+        "ip": "81.2.69.192"
     },
     "tags": [
         "forwarded",
