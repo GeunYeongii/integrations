@@ -60,6 +60,15 @@
                 "time_taken": 9,
                 "x_exception_id": "authentication_redirect_to_virtual_host"
             },
+            "related": {
+                "hosts": [
+                    "server.googleapis.com"
+                ],
+                "ip": [
+                    "10.0.1.2",
+                    "10.0.1.1"
+                ]
+            },
             "server": {
                 "address": "10.0.1.2",
                 "bytes": 1039,
@@ -152,6 +161,18 @@
                 "time_taken": 33,
                 "x_exception_id": "authentication_success"
             },
+            "related": {
+                "hosts": [
+                    "px.moatads.com"
+                ],
+                "ip": [
+                    "10.0.1.2",
+                    "10.0.1.1"
+                ],
+                "user": [
+                    "user1"
+                ]
+            },
             "server": {
                 "address": "10.0.1.2",
                 "bytes": 1231,
@@ -238,6 +259,15 @@
                 },
                 "time_taken": 31,
                 "x_exception_id": "authentication_redirect_to_virtual_host"
+            },
+            "related": {
+                "hosts": [
+                    "t.txt.com"
+                ],
+                "ip": [
+                    "10.0.1.2",
+                    "10.0.1.1"
+                ]
             },
             "server": {
                 "address": "10.0.1.2",
@@ -330,6 +360,19 @@
                 },
                 "time_taken": 63703
             },
+            "related": {
+                "hosts": [
+                    "secure.espn.com"
+                ],
+                "ip": [
+                    "10.0.1.3",
+                    "10.0.1.1",
+                    "10.1.1.2"
+                ],
+                "user": [
+                    "user1"
+                ]
+            },
             "server": {
                 "address": "10.0.1.3",
                 "bytes": 42796,
@@ -403,6 +446,15 @@
                 },
                 "time_taken": 8,
                 "x_exception_id": "authentication_redirect_to_virtual_host"
+            },
+            "related": {
+                "hosts": [
+                    "edge.microsoft.com"
+                ],
+                "ip": [
+                    "10.0.1.2",
+                    "10.0.1.1"
+                ]
             },
             "server": {
                 "address": "10.0.1.2",

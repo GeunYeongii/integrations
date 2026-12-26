@@ -59,6 +59,18 @@
                 },
                 "time_taken": 48
             },
+            "related": {
+                "hosts": [
+                    "pixel.tapad.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
+            },
             "server": {
                 "address": "81.2.69.144",
                 "bytes": 1242,
@@ -158,6 +170,18 @@
                 },
                 "time_taken": 1418
             },
+            "related": {
+                "hosts": [
+                    "p.rfihub.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
+            },
             "server": {
                 "address": "81.2.69.144",
                 "bytes": 1158,
@@ -239,6 +263,18 @@
                     "status": "200"
                 },
                 "time_taken": 382
+            },
+            "related": {
+                "hosts": [
+                    "token.rubiconproject.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
             },
             "server": {
                 "address": "81.2.69.144",
@@ -322,6 +358,18 @@
                 },
                 "time_taken": 1407
             },
+            "related": {
+                "hosts": [
+                    "rtb-csync.smartadserver.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
+            },
             "server": {
                 "address": "81.2.69.144",
                 "bytes": 4897,
@@ -403,6 +451,18 @@
                 },
                 "time_taken": 250
             },
+            "related": {
+                "hosts": [
+                    "a.vidoomy.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
+            },
             "server": {
                 "address": "81.2.69.144",
                 "bytes": 39,
@@ -483,6 +543,18 @@
                     "status": "200"
                 },
                 "time_taken": 203
+            },
+            "related": {
+                "hosts": [
+                    "pixel.quantserve.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
             },
             "server": {
                 "address": "81.2.69.144",
@@ -568,6 +640,18 @@
                     "status": "302"
                 },
                 "time_taken": 535
+            },
+            "related": {
+                "hosts": [
+                    "x.bidswitch.net"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
             },
             "server": {
                 "address": "81.2.69.144",
@@ -658,6 +742,18 @@
                 },
                 "time_taken": 33
             },
+            "related": {
+                "hosts": [
+                    "token.rubiconproject.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
+            },
             "server": {
                 "address": "81.2.69.144",
                 "bytes": 947,
@@ -745,6 +841,18 @@
                     "status": "200"
                 },
                 "time_taken": 531
+            },
+            "related": {
+                "hosts": [
+                    "rules.quantcount.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
             },
             "server": {
                 "address": "81.2.69.144",
@@ -834,6 +942,18 @@
                 },
                 "time_taken": 642
             },
+            "related": {
+                "hosts": [
+                    "aax-eu.amazon-adsystem.com"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
+            },
             "server": {
                 "address": "81.2.69.144",
                 "bytes": 855,
@@ -920,6 +1040,18 @@
                     "status": "302"
                 },
                 "time_taken": 445
+            },
+            "related": {
+                "hosts": [
+                    "x.bidswitch.net"
+                ],
+                "ip": [
+                    "81.2.69.144",
+                    "10.82.255.36"
+                ],
+                "user": [
+                    "aeinstein"
+                ]
             },
             "server": {
                 "address": "81.2.69.144",
